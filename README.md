@@ -4,7 +4,7 @@ A fully functional, full-stack **Campus Event Management System** built with **N
 
 ---
 
-**On this page** · [Features](#-features) · [Tech Stack](#-tech-stack) · [Getting Started](#-getting-started) · [Demo Credentials](#-demo-credentials) · [Project Structure](#-project-structure)
+**On this page** · [Features](#-features) · [Tech Stack](#️-tech-stack) · [Getting Started](#-getting-started) · [Demo Credentials](#-demo-credentials) · [Project Structure](#-project-structure)
 
 ## 📸 Features
 
